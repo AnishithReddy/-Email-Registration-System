@@ -1,0 +1,45 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# Java / Maven
+**/target/
+**/build/
+**/.mvn/wrapper/maven-wrapper.jar
+
+# Angular
+**/node_modules/
+**/dist/
+**/.angular/
+**/coverage/
+
+# IDE files
+.metadata/
+**/.metadata/
+**/.settings/
+**/.classpath
+**/.project
+**/.idea/
+**/.vscode/
+
+# Git
+**/.git/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+.metadata/
+**/.metadata/
+**/node_modules/
+**/target/
+**/dist/
+**/.angular/
+.env
+.env.*
+!.env.example
